@@ -1,0 +1,23 @@
+Field,Value
+Title*,"Vulcan 2022 magnetotelluric survey, South Australia: smooth 3D electrical resistivity model"
+Dataset version*,
+Abstract*,"A three-dimensional electrical resistivity model of the Vulcan iron-oxide copper-gold (IOCG) prospect, about 30 km north-east of Olympic Dam, South Australia, from inversion of broadband magnetotelluric (MT) impedances at 98 sites on a 1 km grid. The inversion used the CGG RLM-3D code with a smoothness constraint, starting from a uniform 100 ohm.m half-space. The model images conductive sedimentary cover about 850 m thick, a low-resistivity zone beneath the cover, and a deeper, vertically extensive conductor. It is the ""smooth"" model of Kay et al. (2024). The companion ""tear"" model is Model 2 (10.25914/htcq-3537). The record holds the model, the data and settings it was computed from, and its responses and misfit. The inversion code is commercial and not included."
+Topic category*,geoscientificInformation
+Field of research (FOR)*,https://linked.data.gov.au/def/anzsrc-for/2020/370401
+License*,Creative Commons Attribution 4.0 International
+Dataset lineage information*,"This model shows how well the ground conducts electricity beneath the Vulcan iron-oxide copper-gold (IOCG) prospect, about 30 km north-east of Olympic Dam, South Australia, where the target rocks lie under about 850 m of sedimentary cover. It was made from magnetotelluric measurements at 98 sites on a 1 km grid, which use natural variations in the Earth's magnetic field to sense resistivity at depth. The model images the conductive cover, a low-resistivity zone beneath it, and a deeper, vertically extensive conductor. It is the ""smooth"" model of Kay et al. (2024)."
+Dataset format*,
+Dataset status,completed
+Maintenance frequency*,as needed
+Temporal extents* (if applicable),
+Spatial extents* (if applicable),
+Owner* (if applicable),
+Credit,
+Supplemental or supporting material,
+Local NCI file path,/g/data/nm08/MATE/Kay-2022-Vulcan
+DOI (NCI Internal Field),
+Keyword/s,"magnetotelluric, electrical resistivity, IOCG, Gawler Craton, RLM-3D, Geotools, magnetotelluric inversion, 3D inversion, smoothness-constrained inversion, regularised inversion, full impedance tensor, galvanic distortion correction"
+Author 1,"Kay, Ben, Unknown, Unknown, https://orcid.org/0000-0002-9738-7277"
+Author 2,"Heinson, Graham, Unknown, Unknown, https://orcid.org/0000-0001-7106-0789"
+Author 3,"Liu, Ying, Unknown, Unknown, https://orcid.org/0000-0002-4159-5755"
+Author 4,"Boren, Goran, Unknown, Unknown, https://orcid.org/0000-0002-7743-7812"
