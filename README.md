@@ -138,5 +138,5 @@ Caption: 3D perspective views of the smooth resistivity model, highlighting diff
 **Model setup figure:**  
 
 Filename: [graphics/Model_Setup.png](https://github.com/user-attachments/assets/00659c0a-0d8e-42b8-bc97-e0bf0fe04fe0)  
-Caption: Inversion mesh used for 3D MT modelling, including padding cells and a structural “tear” boundary at the base of the sedimentary cover. MT site locations are shown as black triangles; drillhole logs provide constraints on the tear depth. Mesh projection UTM Zone 54S. Test. 
+Caption: Inversion mesh used for 3D MT modelling, including padding cells and a structural “tear” boundary at the base of the sedimentary cover. MT site locations are shown as black triangles; drillhole logs provide constraints on the tear depth. Mesh projection UTM Zone 54S. 
   
